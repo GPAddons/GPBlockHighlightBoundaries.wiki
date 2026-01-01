@@ -18,13 +18,12 @@
 **Note:** Unlike GP's visualizations, GPBHB's visualizations do not disappear when interacted with.
 
 ### `type`
-**Type:** `HighlightType` enum constants (Options: `DEBUG_BLOCK`, `GLOWING_ENTITY`; [source](https://github.com/GPAddons/GPBlockHighlightBoundaries/blob/fe1321bb4bfd6fef551282dc5f2a46ba73a5cbd3/core/src/main/java/com/github/gpaddons/blockhighlightboundaries/type/HighlightType.java))  
+**Type:** `HighlightType` enum constants (Options: `GLOWING_ENTITY`; [source](https://github.com/GPAddons/GPBlockHighlightBoundaries/blob/6f9eab43754182824c2bf48b5f1b14a1929eb717/core/src/main/java/com/github/gpaddons/blockhighlightboundaries/type/HighlightType.java))  
 **Default:** `GLOWING_ENTITY`  
 **Description:** The type of highlight element to use.  
 **Note:**
-* `DEBUG_BLOCK` is an unofficial undocumented client feature and may be removed in future versions. While it accepts full RGBA colors, it only renders the green and alpha elements.
+* `DEBUG_BLOCK` was an unofficial undocumented client feature. Due to its volatile nature, support for it has been dropped.
 * `GLOWING_ENTITY` is limited to Minecraft team colors (legacy chat colors). An effort is made to match the closest legacy color from the RGBA color when using this mode, but results may vary. For a guarantee, use exact colors as defined on the wiki: https://minecraft.fandom.com/wiki/Formatting_codes#Color_codes
-* Depending on adapter used, certain highlight types are not available. PacketEvents1 does not have the capacity to send entity data, so only `DEBUG_BLOCK` is available when using it. PacketEvents2 does not have the capacity to send custom payloads, so only `GLOWING_ENTITY` is available when using it.
 
 ### `style`
 **Type:** `HighlightStyle` enum constants (Options: `FLAT`, `SNAP_TO_SURFACE`; [source](https://github.com/GPAddons/GPBlockHighlightBoundaries/blob/fe1321bb4bfd6fef551282dc5f2a46ba73a5cbd3/core/src/main/java/com/github/gpaddons/blockhighlightboundaries/style/HighlightStyle.java))  
